@@ -7,6 +7,7 @@ export const products: Product[] = [
     brand: 'Vortex',
     category: ['bladeless', 'budget'],
     illustration: 'bladeless',
+    asin: 'B0H8BRL9KY',
     priceGBP: 40,
     rating: 3.6,
     ratingBreakdown: [
@@ -277,6 +278,7 @@ export const products: Product[] = [
     brand: 'Russell Hobbs',
     category: ['budget', 'remote'],
     illustration: 'standard',
+    asin: 'B0DWXR3XN6',
     priceGBP: 45,
     rating: 4.1,
     ratingBreakdown: [

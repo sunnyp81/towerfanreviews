@@ -5,6 +5,7 @@
   "description": "towerfanreviews.uk — UK tower fan reviews, comparisons and buying guides",
   "scripts": {
     "dev": "astro dev",
+    "prebuild": "node scripts/amazon-image-sync.mjs towerfan-21 src/data/products/dyson.ts src/data/products/reviews-budget.ts src/data/products/reviews-mid.ts src/data/products/reviews-premium.ts",
     "build": "astro build",
     "preview": "astro preview",
     "deploy": "astro build && wrangler pages deploy dist --project-name towerfanreviews --branch master --commit-dirty=true",

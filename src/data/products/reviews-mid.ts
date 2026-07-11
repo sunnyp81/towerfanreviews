@@ -46,6 +46,7 @@ export const products: Product[] = [
     brand: 'Dimplex',
     category: ['best', 'heater'],
     illustration: 'heater',
+    asin: 'B0F4L8RGQB',
     priceGBP: 55,
     rating: 3.8,
     ratingBreakdown: [
@@ -124,6 +125,7 @@ export const products: Product[] = [
     brand: 'Honeywell',
     category: ['best', 'remote'],
     illustration: 'standard',
+    asin: 'B017UA3QU8',
     priceGBP: 45,
     rating: 3.9,
     ratingBreakdown: [

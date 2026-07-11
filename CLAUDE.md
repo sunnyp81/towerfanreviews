@@ -58,5 +58,8 @@ Fixed: sitewide fabricated testing claims (incl. homepage "120+ hours of testing
 5. Submit sitemap `https://towerfanreviews.uk/sitemap-index.xml` to GSC + Bing.
 6. Re-attach Ezoic / set up AdSense when traffic returns.
 
+## Amazon ASINs + images, 2026-07-11
+6/22 products got real ASINs after sanity-checking amazon-creators-sync's backfill-proposals.json against product brand/model (dyson-purifier-cool, vortex-air-pro, russell-hobbs-tower-fan, dimplex-mont-blanc, honeywell-ho-5500re-oscillating, levoit-tower-fan); 16 skipped as clear mismatches (wrong brand, heater-not-fan, accessory/remote instead of the product, or duplicate ASIN across two different SKUs), incl. priority pages dyson-cool-am07, dimplex-dxmbcf and igenix-df0030 which still need a manually sourced ASIN. `dimplex-dxmbcf` vs `dimplex-mont-blanc` were checked per the dedup flag: kept as separate products since their specs genuinely differ (fan-only vs fan+heater) and DXMBCF's only proposed ASIN was a remote-control accessory, not the fan. `scripts/amazon-image-sync.mjs` (vendored from `amazon-creators-sync`) now runs as an npm `prebuild` step, writing gitignored `src/data/amazon-images.json`; `ProductCard`/`SpecBox` pull real photos from it via `src/lib/product-image.ts`, falling back to the SVG illustration when absent. Deployed via `npm run deploy` (wrangler), verified live on towerfanreviews.uk.
+
 ## Old site assets
 Drive workspace `G:\My Drive\SEO\sites\towerfanreviews.uk\` (old WP config, ugc-content, backups) — historical only.

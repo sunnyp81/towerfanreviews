@@ -130,6 +130,7 @@ export const products: Product[] = [
     brand: 'Levoit',
     category: ['best', 'quiet', 'remote'],
     illustration: 'standard',
+    asin: 'B0CWYDGCZ7',
     priceGBP: 70,
     rating: 4.0,
     ratingBreakdown: [

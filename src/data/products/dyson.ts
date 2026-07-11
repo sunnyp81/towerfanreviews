@@ -47,6 +47,7 @@ export const products: Product[] = [
     brand: 'Dyson',
     category: ['bladeless', 'quiet', 'premium', 'remote'],
     illustration: 'bladeless',
+    asin: 'B0F63JGTGF',
     priceGBP: 400,
     rating: 4.3,
     pros: [
