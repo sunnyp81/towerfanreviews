@@ -58,6 +58,48 @@ Fixed: sitewide fabricated testing claims (incl. homepage "120+ hours of testing
 5. Submit sitemap `https://towerfanreviews.uk/sitemap-index.xml` to GSC + Bing.
 6. Re-attach Ezoic / set up AdSense when traffic returns.
 
+## 🔴 Bing blackout diagnosis, 2026-08-03
+
+**Bing traffic did not stop 60 days ago. It stopped on 2025-07-04 — 13 months ago.** `get_page_stats` holds
+weekly data from 2025-04-18 to 2025-07-04 and then nothing: the site was growing into peak season
+(365 impressions / 33 clicks in the week of 2025-06-20, 292/24 the week after), then collapsed to 13/4 on
+2025-07-04 and never returned a single row again. The "0 clicks / 0 impressions for 60 days" is just the
+visible tail of a 13-month site-level suppression, and it **predates the Astro rebuild by a year** — nothing
+in this repo caused it and nothing in this repo will lift it on its own.
+
+Timing matches the old WordPress hack (casino/slots spam URLs, see the `_redirects` note above). Bing
+demotes hacked-spam domains hard and is slow to forgive. That is the leading hypothesis.
+
+Ruled OUT by evidence (all checked live 2026-08-03):
+- robots.txt does not block bingbot. The Cloudflare managed block lists only AI crawlers (Amazonbot, GPTBot,
+  ClaudeBot, CCBot, Google-Extended, Applebot-Extended, Bytespider, meta-externalagent) and sets
+  `Content-Signal: search=yes`, which explicitly permits search indexing. Both `User-agent: *` groups are `Allow: /`.
+- No meta robots noindex, no `X-Robots-Tag` header, canonicals self-referential and correct, no hreflang.
+- Sitemap resolves (51 URLs), submitted 2026-07-17, Bing status **Success**.
+- `get_blocked_urls` is empty — nothing manually blocked.
+- No Cloudflare edge mitigation: bingbot/Googlebot/curl UAs all get 200, no `cf-mitigated` header.
+- `ContainsMalware` = 0 every day for the 181 days of available crawl stats.
+
+The compounding problem: **Bing has never crawled the new site.** `/best-tower-fans/` and
+`/best-quiet-tower-fans/` return `DiscoveryDate` = year 0001 and `DocumentSize` 0 — never discovered.
+`/dyson-cool-am07/` was last crawled 2026-05-14, i.e. the old WP version, pre-relaunch. Bing's index is still
+the old WP footprint and it is draining fast as those URLs 404: InIndex 772 (flat Feb-Jun) → 666 (Jul 4) →
+**302 (Aug 2)**. `get_link_counts` returns zero inbound links. So: demoted domain → throttled crawl budget →
+new content never gets in.
+
+Could NOT determine: `get_rank_and_traffic_stats` and `get_query_stats` are broken (pydantic list-vs-dict bug),
+`get_children_url_info` and `get_url_traffic_info` return HTTP 405, and a live `site:` check on bing.com is
+captcha-blocked. So the exact 60-day figure is unverified independently, and there is no way from the API to
+confirm or exclude a manual spam action.
+
+NOT yet actioned (needs Sunny's call — deliberately left alone):
+1. Submit the 51 live URLs via `submit_url_batch` (quota 100/day, 2900/mo, unused). Cheapest real test of
+   whether crawling resumes.
+2. Remove the two dead sitemaps still registered in Bing (`/sitemap.xml`, `/sitemap_index.xml`) — both now 404.
+3. Fix the 2 real 404s Bing lists: `/bionaire-ultra-slim/`, `/vonhaus/`.
+4. Add a CF Redirect Rule for `www.` + `towerfanreviews.pages.dev` → apex (both still serve 200, unconsolidated).
+5. Inbound links are effectively zero. Without them Bing has no reason to re-crawl a domain it distrusts.
+
 ## Amazon ASINs + images, 2026-07-11
 6/22 products got real ASINs after sanity-checking amazon-creators-sync's backfill-proposals.json against product brand/model (dyson-purifier-cool, vortex-air-pro, russell-hobbs-tower-fan, dimplex-mont-blanc, honeywell-ho-5500re-oscillating, levoit-tower-fan); 16 skipped as clear mismatches (wrong brand, heater-not-fan, accessory/remote instead of the product, or duplicate ASIN across two different SKUs), incl. priority pages dyson-cool-am07, dimplex-dxmbcf and igenix-df0030 which still need a manually sourced ASIN. `dimplex-dxmbcf` vs `dimplex-mont-blanc` were checked per the dedup flag: kept as separate products since their specs genuinely differ (fan-only vs fan+heater) and DXMBCF's only proposed ASIN was a remote-control accessory, not the fan. `scripts/amazon-image-sync.mjs` (vendored from `amazon-creators-sync`) now runs as an npm `prebuild` step, writing gitignored `src/data/amazon-images.json`; `ProductCard`/`SpecBox` pull real photos from it via `src/lib/product-image.ts`, falling back to the SVG illustration when absent. Deployed via `npm run deploy` (wrangler), verified live on towerfanreviews.uk.
 

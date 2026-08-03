@@ -14,8 +14,9 @@ export const SITE = {
   url: 'https://towerfanreviews.uk',
   domain: 'towerfanreviews.uk',
   tagline: 'Independent UK tower fan reviews & buying guides',
+  // Keep at or under 165 chars so Google does not truncate the snippet.
   description:
-    'Independent UK tower fan reviews, comparisons and buying guides. We compare bladeless, hot & cold and quiet tower fans on published specs, owner reviews and running costs.',
+    'Independent UK tower fan reviews and buying guides. We compare bladeless, hot & cold and quiet tower fans on published specs, owner reviews and running costs.',
   locale: 'en_GB',
   twitter: '@towerfanreviews',
   publisher: 'Tower Fan Reviews',

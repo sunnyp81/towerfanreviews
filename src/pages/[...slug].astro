@@ -11,6 +11,7 @@ import AdSlot from '@components/AdSlot.astro';
 import EmailCapture from '@components/EmailCapture.astro';
 import RatingStars from '@components/RatingStars.astro';
 import { getProduct, getProducts } from '@data/products';
+import { resolveProductImage } from '@lib/product-image';
 import { SITE, EDITOR, canonical, graph, breadcrumbSchema, faqSchema, reviewSchema, itemListSchema, articleSchema, personSchema } from '@lib/seo';
 
 export async function getStaticPaths() {
@@ -56,10 +57,12 @@ const pub = data.publishDate;
 const mod = data.updatedDate ?? data.publishDate;
 const schemaNodes: object[] = [personSchema(), breadcrumbSchema(crumbs.map((c) => ({ name: c.name, url: canonical(c.url) })))];
 if (product) {
-  schemaNodes.push(reviewSchema({ name: product.name, brand: product.brand, rating: product.rating, description: data.description, url: canonical(path), image: product.image, datePublished: pub, dateModified: mod }));
+  // Only ever the product's own resolved photo. If there is none we omit `image`
+  // rather than substituting the generic OG image, which would not be the product.
+  schemaNodes.push(reviewSchema({ name: product.name, brand: product.brand, rating: product.rating, description: data.description, url: canonical(path), image: resolveProductImage(product)?.url, datePublished: pub, dateModified: mod }));
 } else {
   // guides + roundups get Article schema for freshness + authorship
-  schemaNodes.push(articleSchema({ headline: h1, description: data.description, url: canonical(path), datePublished: pub, dateModified: mod }));
+  schemaNodes.push(articleSchema({ headline: h1, description: data.description, url: canonical(path), image: canonical(data.ogImage ?? '/og-default.png'), datePublished: pub, dateModified: mod }));
 }
 if (items.length) schemaNodes.push(itemListSchema(items.map((p) => ({ name: p.name, url: p.hasReview ? canonical(`/${p.slug}/`) : canonical(path) }))));
 const fq = faqSchema(data.faqs);

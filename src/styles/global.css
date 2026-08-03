@@ -132,8 +132,9 @@ h1, h2, h3, h4, h5 {
 .btn-cta { background: linear-gradient(180deg, var(--color-heat-600), var(--color-heat-700));
   color: #fff; box-shadow: 0 4px 14px rgba(249, 89, 31, 0.28); }
 .btn-cta:hover { box-shadow: var(--shadow-glow); transform: translateY(-2px); }
-.btn-breeze { background: var(--color-breeze-600); color: #fff; }
-.btn-breeze:hover { background: var(--color-breeze-700); transform: translateY(-2px); box-shadow: 0 10px 24px rgba(8, 131, 163, 0.28); }
+/* breeze-600 behind white text is 4.39:1 and fails AA; breeze-700 is 6.30:1. */
+.btn-breeze { background: var(--color-breeze-700); color: #fff; }
+.btn-breeze:hover { background: var(--color-breeze-800); transform: translateY(-2px); box-shadow: 0 10px 24px rgba(8, 131, 163, 0.28); }
 .btn-ghost { background: #fff; color: var(--color-breeze-700); border: 1px solid var(--color-breeze-600); }
 .btn-ghost:hover { border-color: var(--color-breeze-700); background: var(--color-breeze-50); }
 
