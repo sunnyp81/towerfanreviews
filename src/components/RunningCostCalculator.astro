@@ -1,0 +1,103 @@
+---
+// Progressive running-cost calculator: default result is static HTML, inline script updates it.
+const presets = [
+  { label: 'Tower fan', watts: 40 },
+  { label: 'Large tower fan', watts: 60 },
+  { label: 'Pedestal fan', watts: 50 },
+  { label: 'Portable air conditioner', watts: 900 },
+  { label: 'Fan heater', watts: 2000 },
+];
+const rates = [
+  { id: 'rc-r1', value: 26.32, label: '26.32p (Ofgem cap, 1 Oct to 31 Dec 2026)' },
+  { id: 'rc-r2', value: 32.69, label: '32.69p (Ofgem cap, 1 Jan to 31 Mar 2027)' },
+];
+const fmt = (p: number) => {
+  if (!isFinite(p)) return '0p';
+  if (p >= 100) return '£' + (p / 100).toFixed(2);
+  return (p < 10 ? p.toFixed(2) : p.toFixed(1)).replace(/\.?0+$/, '') + 'p';
+};
+const watts = 40, hours = 8, days = 1, rate = 26.32;
+const kwh = watts / 1000;
+const perHour = kwh * rate;
+const perDay = perHour * hours;
+const total = perDay * days;
+const num = (n: number) => n.toLocaleString('en-GB');
+const sumText = `${num(watts)}W ÷ 1,000 × ${hours} hours × ${rate}p = ${fmt(perDay)} per day`;
+const inp = 'mt-1 block w-full rounded-lg border border-breeze-100 bg-white px-3 py-2 text-ink-900 focus-visible:outline-none';
+---
+<section aria-labelledby="rc-h" class="mb-8 rounded-2xl border border-breeze-100 bg-white shadow-card p-5 sm:p-6" data-running-cost>
+  <h2 id="rc-h" class="text-xl mb-4">Work out your running cost</h2>
+  <form class="grid gap-4 sm:grid-cols-2" onsubmit="return false" novalidate>
+    <div>
+      <label for="rc-app" class="text-sm font-medium text-ink-700">Appliance</label>
+      <select id="rc-app" class={inp}>
+        {presets.map((p, i) => <option value={p.watts} selected={i === 0}>{p.label} {num(p.watts)}W</option>)}
+      </select>
+    </div>
+    <div>
+      <label for="rc-watts" class="text-sm font-medium text-ink-700">Power in watts</label>
+      <input id="rc-watts" type="number" inputmode="decimal" min="0" step="any" value={watts} class={inp} />
+    </div>
+    <div>
+      <label for="rc-hours" class="text-sm font-medium text-ink-700">Hours per day</label>
+      <input id="rc-hours" type="number" inputmode="decimal" min="0" max="24" step="any" value={hours} class={inp} />
+    </div>
+    <div>
+      <label for="rc-days" class="text-sm font-medium text-ink-700">Number of days</label>
+      <input id="rc-days" type="number" inputmode="numeric" min="0" step="1" value={days} class={inp} />
+    </div>
+    <fieldset class="sm:col-span-2">
+      <legend class="text-sm font-medium text-ink-700">Unit rate</legend>
+      <div class="mt-1 grid gap-2">
+        {rates.map((r, i) => (
+          <label for={r.id} class="flex items-start gap-2 text-ink-700"><input id={r.id} type="radio" name="rc-rate" value={r.value} checked={i === 0} class="mt-1.5" /><span>{r.label}</span></label>
+        ))}
+        <div class="flex flex-wrap items-center gap-2">
+          <label for="rc-rc" class="flex items-center gap-2 text-ink-700"><input id="rc-rc" type="radio" name="rc-rate" value="custom" />Custom rate</label>
+          <label for="rc-custom" class="sr-only">Custom rate in pence per kWh</label>
+          <input id="rc-custom" type="number" inputmode="decimal" min="0" step="any" placeholder="p per kWh" class="w-32 rounded-lg border border-breeze-100 bg-white px-3 py-2 text-ink-900" />
+          <span class="text-sm text-ink-500">p per kWh</span>
+        </div>
+      </div>
+    </fieldset>
+  </form>
+  <div class="mt-5 rounded-xl bg-mist p-4" id="rc-result" aria-live="polite" aria-atomic="true">
+    <dl class="grid grid-cols-3 gap-3 text-center">
+      <div><dt class="text-xs font-semibold uppercase tracking-wide text-ink-500">Per hour</dt><dd class="font-display text-xl font-semibold text-ink-900" data-out="hour">{fmt(perHour)}</dd></div>
+      <div><dt class="text-xs font-semibold uppercase tracking-wide text-ink-500">Per day</dt><dd class="font-display text-xl font-semibold text-ink-900" data-out="day">{fmt(perDay)}</dd></div>
+      <div><dt class="text-xs font-semibold uppercase tracking-wide text-ink-500">Total</dt><dd class="font-display text-xl font-semibold text-ink-900" data-out="total">{fmt(total)}</dd></div>
+    </dl>
+    <p class="mt-3 text-sm text-ink-700" data-out="sum">{sumText}</p>
+  </div>
+  <p class="mt-3 text-sm text-ink-500">Rates are the average Direct Debit unit rate. Source: <a href="https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges" target="_blank" rel="noopener noreferrer" class="font-medium text-breeze-700 underline underline-offset-2">Ofgem energy price cap</a>. Your own rate may differ.</p>
+</section>
+<script is:inline>
+(function () {
+  var root = document.querySelector('[data-running-cost]');
+  if (!root) return;
+  var $ = function (id) { return document.getElementById(id); };
+  var fmt = function (p) {
+    if (!isFinite(p)) return '0p';
+    if (p >= 100) return '£' + (p / 100).toFixed(2);
+    return (p < 10 ? p.toFixed(2) : p.toFixed(1)).replace(/\.?0+$/, '') + 'p';
+  };
+  var n = function (v) { var x = parseFloat(v); return isFinite(x) && x > 0 ? x : 0; };
+  var out = function (k) { return root.querySelector('[data-out="' + k + '"]'); };
+  function rate() {
+    var c = root.querySelector('input[name="rc-rate"]:checked');
+    return c && c.value !== 'custom' ? parseFloat(c.value) : n($('rc-custom').value);
+  }
+  function update() {
+    var w = n($('rc-watts').value), h = n($('rc-hours').value), d = n($('rc-days').value), r = rate();
+    var hour = w / 1000 * r, day = hour * h;
+    out('hour').textContent = fmt(hour);
+    out('day').textContent = fmt(day);
+    out('total').textContent = fmt(day * d);
+    out('sum').textContent = w.toLocaleString('en-GB') + 'W ÷ 1,000 × ' + h + ' hours × ' + r + 'p = ' + fmt(day) + ' per day' + (d !== 1 ? '; × ' + d + ' days = ' + fmt(day * d) : '');
+  }
+  $('rc-app').addEventListener('change', function () { $('rc-watts').value = this.value; update(); });
+  $('rc-custom').addEventListener('focus', function () { $('rc-rc').checked = true; update(); });
+  root.addEventListener('input', update);
+  root.addEventListener('change', update);
+})();
+</script>
