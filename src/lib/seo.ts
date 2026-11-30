@@ -7,7 +7,7 @@ export const ADS_ENABLED = false;
 // Set PUBLIC_GA4_ID (e.g. G-XXXXXXXXXX) in the Cloudflare Pages build env to enable
 // analytics. The privacy policy reads this too, so it can never claim analytics we
 // do not actually run.
-export const GA4_ID: string = import.meta.env.PUBLIC_GA4_ID ?? '';
+export const GA4_ID: string = import.meta.env.PUBLIC_GA4_ID || 'G-DQ0N4L2LC8';
 
 export const SITE = {
   name: 'Tower Fan Reviews',

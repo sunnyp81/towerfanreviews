@@ -71,17 +71,15 @@ const og = ogImage ?? '/og-default.png';
         function gtag() { dataLayer.push(arguments); }
         gtag('js', new Date());
         gtag('config', GA4_ID, { anonymize_ip: true });
+        // Affiliate clicks are the site's money event: one GA4 event per Amazon button click.
+        document.addEventListener('click', function (e) {
+          var a = e.target.closest && e.target.closest('a[data-affiliate]');
+          if (!a) return;
+          gtag('event', 'affiliate_click', { product: a.dataset.product || '', placement: a.dataset.placement || '', link_url: a.href });
+        });
       </script>
     </Fragment>
   )}
-    <!-- GA4 -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DQ0N4L2LC8"></script>
-    <script is:inline>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-DQ0N4L2LC8');
-    </script>
   </head>
 <body class="min-h-screen flex flex-col bg-frost">
   <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:z-[100] focus:top-3 focus:left-3 focus:bg-white focus:px-4 focus:py-2 focus:rounded-lg focus:shadow-lift focus:text-breeze-700 focus:font-semibold">Skip to content</a>

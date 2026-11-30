@@ -5,7 +5,7 @@ description: "The Dimplex Mont Blanc is sold as a cooling tower fan, not a heate
 h1: "Dimplex Mont Blanc Tower Fan Review"
 heroEyebrow: "Tower fan review, corrected"
 productSlug: dimplex-mont-blanc
-updatedDate: 2026-06-21
+updatedDate: 2026-11-30
 featured: false
 faqs:
   - q: "Does the Dimplex Mont Blanc work as a heater as well as a fan?"

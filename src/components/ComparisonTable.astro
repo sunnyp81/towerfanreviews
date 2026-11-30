@@ -34,7 +34,7 @@ const valueOf = (p: Product, label: string) => p.specs.find((s) => s.label === l
           {specLabels.map((l) => <td>{valueOf(p, l)}</td>)}
           <td class="whitespace-nowrap font-semibold text-ink-900">{priceBand(p) ?? '-'}</td>
           <td>
-            <a href={affiliateUrl(p)} target="_blank" rel="nofollow sponsored noopener noreferrer" class="btn btn-cta !px-4 !py-3 text-sm whitespace-nowrap">Check price<span class="sr-only"> for {p.name} on Amazon (opens in a new tab)</span></a>
+            <a href={affiliateUrl(p)} target="_blank" rel="nofollow sponsored noopener noreferrer" data-affiliate="amazon" data-product={p.slug} data-placement="table" class="btn btn-cta !px-4 !py-3 text-sm whitespace-nowrap">Check price<span class="sr-only"> for {p.name} on Amazon (opens in a new tab)</span></a>
           </td>
         </tr>
       ))}

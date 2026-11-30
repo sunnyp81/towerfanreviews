@@ -5,7 +5,7 @@ description: "Is the Dimplex DXMBCF Mont Blanc worth buying? We look at airflow,
 h1: "Dimplex DXMBCF Mont Blanc Tower Fan Review"
 heroEyebrow: "Budget tower fan review"
 productSlug: dimplex-dxmbcf
-updatedDate: 2026-06-21
+updatedDate: 2026-11-30
 featured: false
 faqs:
   - q: "Does the Dimplex DXMBCF have a remote control?"

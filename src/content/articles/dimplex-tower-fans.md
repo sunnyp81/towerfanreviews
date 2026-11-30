@@ -8,7 +8,7 @@ brand: Dimplex
 items:
   - dimplex-dxmbcf
   - dimplex-mont-blanc
-updatedDate: 2026-06-21
+updatedDate: 2026-11-30
 featured: false
 faqs:
   - q: "Is Dimplex a good brand for fans?"
