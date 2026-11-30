@@ -1,0 +1,38 @@
+---
+// First-screen pick strip: the answer to "which one?" sits under the H1 on list and review pages.
+import { type Product, priceBand } from '@data/products';
+import FanIllustration from './FanIllustration.astro';
+import RatingStars from './RatingStars.astro';
+import AffiliateButton from './AffiliateButton.astro';
+import { resolveProductImage } from '@lib/product-image';
+interface Props { product: Product; label: string; linkToReview?: boolean; }
+const { product: p, label, linkToReview = true } = Astro.props;
+const img = resolveProductImage(p);
+const band = priceBand(p);
+---
+<div class="mt-5 rounded-2xl border border-breeze-100 bg-white/90 shadow-card p-4 sm:p-5 flex gap-4 items-start sm:items-center">
+  <div class="shrink-0 w-16 h-20 sm:w-20 sm:h-24 rounded-xl bg-mist grid place-items-center overflow-hidden">
+    {img
+      ? <img src={img.url} alt={p.name} width={img.width ?? 500} height={img.height ?? 500} decoding="async" class="h-full w-full object-contain p-1.5" />
+      : <FanIllustration variant={p.illustration ?? 'standard'} class="h-full w-auto" label={`${p.name} tower fan`} />}
+  </div>
+  <div class="min-w-0 flex-1">
+    <p class="text-xs font-semibold uppercase tracking-wide text-heat-700">{label}</p>
+    <p class="font-display font-semibold text-lg leading-snug text-ink-900">
+      {linkToReview && p.hasReview ? <a href={`/${p.slug}/`} class="hover:text-breeze-700">{p.name}</a> : p.name}
+    </p>
+    <div class="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-ink-500">
+      <RatingStars rating={p.rating} size="sm" />
+      {band && <span>{band}</span>}
+    </div>
+    <p class="mt-1.5 text-sm text-ink-700 leading-snug"><span class="font-medium">Best for:</span> {p.bestFor}</p>
+  </div>
+  <div class="hidden sm:flex shrink-0 flex-col items-end gap-1">
+    <span class="text-[0.7rem] text-ink-400">As an Amazon Associate we earn from qualifying purchases.</span>
+    <AffiliateButton product={p} />
+  </div>
+</div>
+<div class="sm:hidden mt-3 flex flex-col gap-1">
+  <span class="text-[0.7rem] text-ink-400 text-center">As an Amazon Associate we earn from qualifying purchases.</span>
+  <AffiliateButton product={p} block />
+</div>

@@ -7,22 +7,23 @@ heroEyebrow: "Year-round heating and cooling"
 category: heater
 items:
   - dyson-hot-cool
-  - dimplex-dxmbcf
-  - dimplex-mont-blanc
-  - honeywell-hy254e-quietset
-updatedDate: 2026-06-21
+updatedDate: 2026-11-30
 featured: false
 faqs:
   - q: "Are tower fan heaters expensive to run?"
-    a: "Most tower fan heaters run at 1,500-2,000W on full heat, which at current UK electricity rates costs roughly 38-51p per hour. Running costs depend heavily on how often you use the heat function and at what setting. The fan-only mode uses as little as 20-50W, which is comparable to any standard tower fan and costs under 1p per hour."
+    a: "Most tower fan heaters run at 1,500W to 2,000W on full heat. At the Ofgem price cap rate of 26.32p per kWh (1 October to 31 December 2026) that is about 39p to 53p an hour, rising to about 49p to 65p an hour from 1 January 2027 at 32.69p per kWh. Running costs depend heavily on how long you use the heat setting. The fan-only mode uses around 20W to 50W, which costs 1p or so an hour."
   - q: "Can a tower fan heater replace a central heating radiator?"
     a: "For small to medium rooms, yes, a tower fan heater can take the place of a radiator for supplemental or occasional heating. It will not heat a large open-plan room as efficiently as a radiator fed by a gas boiler, and it costs more to run per unit of heat. It is most useful as a targeted room heater that you switch on quickly and switch off when the room is warm."
   - q: "Is the Dyson Hot + Cool worth the premium?"
-    a: "If you want one device that handles summer cooling and winter heating quietly and safely, owner reviews rate the Dyson Hot + Cool very highly. Owners report it heats a small room quickly, that the thermostat holds temperature accurately, and that it is near-silent on fan-only mode. The price is high, but you are replacing two appliances. For budget-conscious buyers, a Dimplex model offers most of the functionality at a fraction of the cost."
+    a: "If you want one device that handles summer cooling and winter heating quietly and safely, owner reviews rate the Dyson Hot + Cool very highly. Owners report it heats a small room quickly, that the thermostat holds temperature accurately, and that it is near-silent on fan-only mode. The price is high, but you are replacing two appliances. Dyson released a newer model, the Hot+Cool HF1, in the UK in 2025, so check which version a retailer is selling."
   - q: "Do tower fan heaters have safety cut-offs?"
     a: "All reputable tower fan heaters sold in the UK include overheat protection and tip-over cut-off switches as standard. These are mandatory safety features. Always check for a CE or UKCA mark and buy from a known brand or retailer to ensure the safety features meet UK standards."
   - q: "What heating modes should I look for?"
     a: "Look for at least two heat settings (low and high), a thermostat you can set to a target temperature, and a timer. Oscillation is useful on a heater as it distributes warm air more evenly. A cool-air-only mode means you get a usable fan in summer without needing a separate appliance."
+  - q: "How much does it cost to run a 2,000W fan heater for an hour?"
+    a: "A 2,000W fan heater on full heat uses 2kWh an hour. At the Ofgem price cap rate of 26.32p per kWh (1 October to 31 December 2026) that costs about 53p an hour, and about 65p an hour from 1 January 2027 when the rate rises to 32.69p. A thermostat that cuts the heat once the room is warm brings the real cost down."
+  - q: "Are the Dimplex Mont Blanc and Honeywell QuietSet fan heaters?"
+    a: "No. The Dimplex Mont Blanc (DXMBCF) and the Honeywell HY254E QuietSet are cooling tower fans with no heating element, so they are not on this list. If a tower fan does not list a heat setting and a thermostat in its specification, it will not warm a room."
 relatedSlugs:
   - best-tower-fans
   - tower-fan-buying-guide
@@ -30,9 +31,9 @@ relatedSlugs:
   - best-quiet-tower-fans
 ---
 
-The best tower fan heater in the UK in 2026 is the [Dyson Hot + Cool](/dyson-hot-cool/): owners report it heats a small room quickly, holds temperature accurately and runs near-silently on fan-only mode, and it replaces two appliances in one bladeless unit. For a budget-friendly alternative, the [Dimplex DXMBCF](/dimplex-dxmbcf/) covers year-round heating and cooling at a considerably lower price.
+The best tower fan heater in the UK in 2026 is the [Dyson Hot + Cool](/dyson-hot-cool/): owners report it heats a small room quickly, holds temperature accurately and runs near-silently on fan-only mode, and it replaces two appliances in one bladeless unit. Before you buy any cheaper alternative, check the specification for a heat setting and a thermostat: several popular tower fans that look similar, including the Dimplex Mont Blanc and Honeywell QuietSet models, cool only.
 
-A tower fan heater is one of the more practical purchases you can make for a UK home. Six months of the year you need cooling, six months you need warmth, and a quality hot-and-cold model handles both without taking up two corners of the room. The picks above are the best we have found for doing both jobs well.
+A tower fan heater is one of the more practical purchases you can make for a UK home. Six months of the year you need cooling, six months you need warmth, and a quality hot-and-cold model handles both without taking up two corners of the room. The pick above is the best we have verified for doing both jobs well.
 
 ## How we chose these picks
 
@@ -54,7 +55,7 @@ A fan heater that cannot heat adequately is just an expensive fan. We compared e
 
 The [Dyson Hot + Cool](/dyson-hot-cool/) sits at the top of the premium tier for good reason. The heating is genuinely effective and consistent, the thermostat is accurate, and the bladeless design means there are no exposed heating elements to worry about. The fan-mode performance is class-leading for cool air too.
 
-Dimplex and Honeywell offer solid mid-range alternatives at a considerably lower price. The [Dimplex Mont Blanc](/dimplex-mont-blanc/) is worth a look if you want a quieter heater: it is one of the more refined mid-range options and handles the transition between heat and cool modes smoothly. The [Honeywell HY254E QuietSet](/honeywell-hy254e-quietset/) leans into the quiet angle, which makes it a good choice for a bedroom or home office where the heater might run while you work or sleep. You will notice the difference in materials and noise level compared to a Dyson, but the actual heating performance from either is competitive.
+Dyson released the newer Hot+Cool HF1 in the UK in 2025 ([TechRadar review](https://www.techradar.com/home/air-quality/dyson-hot-and-cool-hf1-review)), so you may see both the AM09 and the HF1 on sale. Below Dyson's price, take care: the Dimplex DXMBCF Mont Blanc and the Honeywell HY254E QuietSet were wrongly included on this page in an earlier version, but both are cooling-only tower fans. They are good summer fans and will not heat a room. If you want a cheaper hot and cold model, confirm it has a heat setting, a thermostat and tip-over protection before you buy.
 
 Budget fan heaters below £50 exist but we would steer most buyers away from unknown brands: thermostat accuracy and safety cut-off quality are harder to verify, and a fan heater that malfunctions is more hazardous than a fan that simply underperforms.
 

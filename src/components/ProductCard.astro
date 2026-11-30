@@ -1,5 +1,5 @@
 ---
-import { type Product } from '@data/products';
+import { type Product, priceBand } from '@data/products';
 import FanIllustration from './FanIllustration.astro';
 import RatingStars from './RatingStars.astro';
 import AffiliateButton from './AffiliateButton.astro';
@@ -38,7 +38,7 @@ const img = resolveProductImage(p);
 
     <div class="flex items-center justify-between">
       <RatingStars rating={p.rating} size="sm" />
-      {p.priceGBP && <span class="font-display font-bold text-ink-900">~£{p.priceGBP}</span>}
+      {priceBand(p) && <span class="text-sm font-semibold text-ink-700">{priceBand(p)}</span>}
     </div>
 
     <p class="text-sm text-ink-500 leading-relaxed">{p.verdict}</p>

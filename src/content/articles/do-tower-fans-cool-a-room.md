@@ -7,6 +7,12 @@ heroEyebrow: "Tower fan guide"
 items:
   - dreo-pilot-max
   - meacofan-1056
+glance:
+  - "A tower fan cools people, not rooms: the air temperature stays the same."
+  - "Moving air speeds up sweat evaporation, so a 28 degree night can feel like 23 or 24 degrees."
+  - "The effect weakens above about 35 degrees and in high humidity."
+  - "For the most benefit, aim the fan at yourself, close blinds by day and cross-ventilate at night."
+  - "A tower fan draws about 30 to 60W against 700 to 1,200W for a portable air conditioner."
 updatedDate: 2026-06-21
 featured: false
 faqs:

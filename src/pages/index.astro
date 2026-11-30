@@ -5,10 +5,12 @@ import FanIllustration from '@components/FanIllustration.astro';
 import ProductCard from '@components/ProductCard.astro';
 import RatingStars from '@components/RatingStars.astro';
 import EmailCapture from '@components/EmailCapture.astro';
-import { products } from '@data/products';
+import { products, getProducts } from '@data/products';
 import { SITE, graph, orgSchema, websiteSchema, canonical } from '@lib/seo';
 
 const topPicks = [...products].sort((a, b) => b.rating - a.rating).slice(0, 6);
+// Hero quick picks: the answer to "which tower fan?" in the first screen, linking to the reviews.
+const quickPicks = getProducts(['dyson-cool-am07', 'dreo-pilot-max', 'dyson-hot-cool', 'meacofan-1056', 'netta']).map((p, i) => ({ p, label: i === 0 ? 'Our No. 1' : (p.award ?? '') }));
 
 const articles = (await getCollection('articles')).filter((a) => !a.data.draft);
 const latestReviews = articles
@@ -64,13 +66,21 @@ const schema = graph(orgSchema(), websiteSchema());
         </dl>
       </div>
 
-      <div class="relative hidden lg:block">
-        <div class="absolute inset-0 -m-6 rounded-[2.5rem] bg-white/40 backdrop-blur-sm border border-white/60 shadow-lift" aria-hidden="true"></div>
-        <div class="relative grid grid-cols-2 gap-4 p-6">
-          <div class="glass rounded-2xl p-4 card-lift translate-y-3"><FanIllustration variant="bladeless" class="h-40 w-full" /><p class="text-center text-sm font-semibold mt-2 text-ink-700">Bladeless</p></div>
-          <div class="glass rounded-2xl p-4 card-lift -translate-y-3"><FanIllustration variant="tall" class="h-40 w-full" /><p class="text-center text-sm font-semibold mt-2 text-ink-700">Oscillating</p></div>
-          <div class="glass rounded-2xl p-4 card-lift -translate-y-2"><FanIllustration variant="heater" class="h-40 w-full" /><p class="text-center text-sm font-semibold mt-2 text-ink-700">Hot &amp; cold</p></div>
-          <div class="glass rounded-2xl p-4 card-lift translate-y-2"><FanIllustration variant="mini" class="h-40 w-full" /><p class="text-center text-sm font-semibold mt-2 text-ink-700">Mini &amp; desk</p></div>
+      <div class="relative">
+        <div class="rounded-3xl bg-white/85 backdrop-blur border border-breeze-100 shadow-lift p-5 sm:p-6">
+          <p class="font-display font-semibold text-lg text-ink-900">Quick picks</p>
+          <p class="text-sm text-ink-500">Our top choices by need, from our <a href="/best-tower-fans/" class="text-breeze-700 underline underline-offset-2">ranked list</a>.</p>
+          <ul class="mt-4 divide-y divide-breeze-100">
+            {quickPicks.map(({ p, label }) => (
+              <li class="py-3 flex items-center justify-between gap-3">
+                <div class="min-w-0">
+                  <p class="text-[0.7rem] font-semibold uppercase tracking-wide text-heat-700">{label}</p>
+                  <a href={`/${p.slug}/`} class="font-display font-semibold text-ink-900 hover:text-breeze-700 leading-snug">{p.name}</a>
+                </div>
+                <RatingStars rating={p.rating} size="sm" />
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
     </div>

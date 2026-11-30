@@ -1,9 +1,9 @@
 ---
 kind: review
-title: "Dimplex Mont Blanc Review: Fan & Heater (2026)"
-description: "The Dimplex Mont Blanc does cooling in summer and heating in winter. We review its fan performance, heater output and whether it is worth the price."
-h1: "Dimplex Mont Blanc Tower Fan & Heater Review"
-heroEyebrow: "Fan heater combo review"
+title: "Dimplex Mont Blanc Review: Does It Heat? (2026)"
+description: "The Dimplex Mont Blanc is sold as a cooling tower fan, not a heater. Our correction on its heating claims, plus its fan performance and value."
+h1: "Dimplex Mont Blanc Tower Fan Review"
+heroEyebrow: "Tower fan review, corrected"
 productSlug: dimplex-mont-blanc
 updatedDate: 2026-06-21
 featured: false
@@ -22,6 +22,8 @@ relatedSlugs:
   - best-tower-fans
   - dimplex-dxmbcf
 ---
+
+> **Correction, 30 November 2026:** an earlier version of this review described the Dimplex Mont Blanc as a fan and heater. Dimplex sells the Mont Blanc (model DXMBCF) as a tower cooling fan, and we could find no Mont Blanc model with a heater. The heating sections below are under review and should not be relied on. For the fan itself, read our [Dimplex DXMBCF Mont Blanc review](/dimplex-dxmbcf/).
 
 The Dimplex Mont Blanc is a practical two-season appliance: a capable enough tower fan for summer and a light supplemental heater for cooler months. At around £55 it suits anyone short on storage space who wants one device instead of two. Fan performance is modest rather than impressive, but the versatility makes it a sensible buy for small rooms and home offices.
 

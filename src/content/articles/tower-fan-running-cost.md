@@ -7,17 +7,22 @@ heroEyebrow: "Tower fan guide"
 items:
   - dreo-pilot-max
   - honeywell-hy254e-quietset
-updatedDate: 2026-06-21
+glance:
+  - "A tower fan costs roughly 1p to 2p an hour to run at the Ofgem cap rate of 26.32p per kWh (October to December 2026)."
+  - "Eight hours overnight at 40W costs about 8p; at the January 2027 rate of 32.69p it is about 10.5p."
+  - "Ten hours a day for a 90-day summer comes to about £9.50 for a 40W fan."
+  - "A 900W portable air conditioner costs about 18 times more per hour than a 50W tower fan."
+updatedDate: 2026-11-30
 featured: false
 faqs:
   - q: "How much does it cost to run a tower fan per hour?"
-    a: "At 2026 UK energy prices of around 24-28p per kWh, a typical 40W tower fan costs less than 1.5p per hour. A larger 60W model costs around 1.5-1.7p per hour. Running one all evening is cheaper than a single cup of tea."
+    a: "At the Ofgem price cap rate of 26.32p per kWh (1 October to 31 December 2026), a typical 40W tower fan costs about 1p per hour, rising to about 1.3p from 1 January 2027 when the rate goes to 32.69p. A larger 60W model costs about 1.6p to 2p per hour."
   - q: "How much does it cost to run a tower fan overnight?"
-    a: "An 8-hour overnight run costs roughly 8-14p for a standard tower fan, depending on wattage and your tariff. On an average annual tariff of around 24p per kWh, an 8-hour run at 40W costs about 7.7p."
+    a: "An 8-hour overnight run costs roughly 6p to 16p for a standard tower fan, depending on wattage and your tariff. At 26.32p per kWh, an 8-hour run at 40W costs about 8.4p."
   - q: "Is it expensive to leave a tower fan on all day?"
-    a: "No. Running a 40W fan for 12 hours costs around 11-14p. Even daily use through a three-month summer adds up to roughly £10-13 in total electricity costs."
+    a: "No. Running a 40W fan for 12 hours costs about 13p to 16p at the current price cap rates. Even 10 hours a day through a three-month summer adds up to roughly £9.50 to £12 in electricity."
   - q: "How much does a tower fan cost to run compared to an air conditioner?"
-    a: "A portable air conditioner typically draws 700W-1,200W, making it 15 to 30 times more expensive to run than a 40W tower fan. An air conditioner running overnight can cost £1.50-£3.00, versus around 10p for a tower fan."
+    a: "A portable air conditioner typically draws 700W-1,200W, making it 15 to 30 times more expensive to run than a 40W tower fan. An air conditioner running overnight can cost £1.50 to £3.10, versus around 10p for a tower fan."
   - q: "Do bladeless tower fans cost more to run?"
     a: "Not significantly. Dyson bladeless models tend to draw 35W-56W depending on speed setting, which is comparable to most bladed tower fans. The running cost difference between a bladeless and a standard tower fan is rarely more than 0.5p per hour."
 relatedSlugs:
@@ -26,11 +31,11 @@ relatedSlugs:
   - do-tower-fans-cool-a-room
 ---
 
-Tower fans cost roughly 1-2p per hour to run at 2026 UK energy prices, making them one of the cheapest appliances in any home. A 40W fan left on overnight costs under 10p. This guide shows the exact maths across wattages, compares overnight and seasonal costs, and puts tower fan running costs alongside air conditioning.
+Tower fans cost roughly 1p to 2p per hour to run at current UK energy prices, making them one of the cheapest appliances in any home. A 40W fan left on overnight costs about 8p to 11p. This guide shows the exact maths across wattages, compares overnight and seasonal costs, and puts tower fan running costs alongside air conditioning.
 
-## 2026 UK energy prices
+## UK electricity prices this winter
 
-The [Ofgem price cap](https://www.ofgem.gov.uk/energy-price-cap) for Q2 2026 is set at around 24p per kWh for most households on a standard variable tariff. Some fixed-rate deals are slightly cheaper (around 22p) and some prepayment meters run slightly higher (up to 28p). This guide uses 24p per kWh as the working figure and 28p as the high-end reference.
+The [Ofgem price cap](https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges) sets the average electricity unit rate for households paying by Direct Debit at 26.32p per kWh from 1 October to 31 December 2026, rising to 32.69p per kWh from 1 January to 31 March 2027. Ofgem notes there is no VAT on electricity from 1 October 2026 to 30 June 2027. Your own rate depends on your region, tariff and payment method. This guide uses 26.32p as the working figure and 32.69p for the January rate.
 
 ## How many watts does a tower fan use?
 
@@ -49,14 +54,14 @@ To calculate running cost per hour:
 
 Watts divided by 1,000 = kWh per hour. Then multiply by your unit rate.
 
-| Fan wattage | Cost per hour at 24p/kWh | Cost per hour at 28p/kWh |
-|-------------|--------------------------|--------------------------|
-| 30W | 0.72p | 0.84p |
-| 40W | 0.96p | 1.12p |
-| 50W | 1.20p | 1.40p |
-| 60W | 1.44p | 1.68p |
+| Fan wattage | Cost per hour at 26.32p/kWh | Cost per hour at 32.69p/kWh |
+|-------------|-----------------------------|-----------------------------|
+| 30W | 0.79p | 0.98p |
+| 40W | 1.05p | 1.31p |
+| 50W | 1.32p | 1.63p |
+| 60W | 1.58p | 1.96p |
 
-In practice, a standard tower fan on medium speed costs roughly 1p per hour. A large, high-spec model on maximum costs under 2p per hour.
+In practice, a standard tower fan on medium speed costs roughly 1p per hour. A large, high-spec model on maximum costs about 2p per hour.
 
 ## Overnight running cost (8 hours)
 
@@ -67,27 +72,27 @@ In practice, a standard tower fan on medium speed costs roughly 1p per hour. A l
 | 50W | 9.6p | 11.2p |
 | 60W | 11.5p | 13.4p |
 
-Running a 40W fan overnight costs less than 10p. Over a full week that is under 70p. Over a three-month summer it is roughly £8-£9.
+Running a 40W fan overnight costs about 8p at 26.32p per kWh. Over a full week that is under 60p. Over 90 nights it is roughly £7.60.
 
 ## Full summer season estimate
 
 For a fan running 10 hours per day across 90 days of summer:
 
-- 40W fan: 900 hours x 0.04 kWh = 36 kWh x 24p = around £8.64
-- 60W fan: 900 hours x 0.06 kWh = 54 kWh x 24p = around £12.96
+- 40W fan: 900 hours x 0.04 kWh = 36 kWh x 26.32p = around £9.48
+- 60W fan: 900 hours x 0.06 kWh = 54 kWh x 26.32p = around £14.21
 
-Even the most enthusiastic fan user will spend less than £15 running a tower fan all summer. Electricity is genuinely not a reason to avoid tower fans.
+At 32.69p per kWh the same figures are about £11.77 and £17.65. Summer 2027 rates are not yet set, but even a heavy user is looking at well under £20 for a whole summer. Electricity is not a reason to avoid tower fans.
 
 ## Tower fan vs air conditioning: the real comparison
 
 This is where the numbers become stark. A portable air conditioner typically draws 700W-1,200W. Using 900W as a midpoint:
 
-- Air conditioner: 900W x 24p / 1,000 = 21.6p per hour
-- Tower fan (50W): 50W x 24p / 1,000 = 1.2p per hour
+- Air conditioner: 900W x 26.32p / 1,000 = 23.7p per hour
+- Tower fan (50W): 50W x 26.32p / 1,000 = 1.3p per hour
 
-The air conditioner costs roughly 18 times more per hour. Running an air conditioner overnight (8 hours) at 900W costs around £1.73. A 50W tower fan overnight costs about 9.6p.
+The air conditioner costs roughly 18 times more per hour. Running an air conditioner overnight (8 hours) at 900W costs around £1.90. A 50W tower fan overnight costs about 10.5p.
 
-Over a summer, replacing overnight air conditioning use with a tower fan could save £100-£150 in electricity alone, depending on how often you would have run it.
+Over a summer, replacing overnight air conditioning use with a tower fan could save well over £100 in electricity alone, depending on how often you would have run it.
 
 For more on whether a fan actually keeps you cool enough to avoid needing air conditioning, see [do tower fans actually cool a room](/do-tower-fans-cool-a-room/).
 
@@ -107,6 +112,6 @@ A fan combined with good ventilation (open windows at night when outside tempera
 
 ## The bottom line
 
-A tower fan costs roughly 1-2p per hour to run in 2026. Running one overnight costs less than 15p. For the full summer, total electricity costs typically come in under £15. Energy cost is not a factor worth worrying about when choosing or using a tower fan.
+A tower fan costs roughly 1p to 2p per hour to run at current prices. Running one overnight costs about 6p to 16p. For the full summer, total electricity costs typically come in under £15 at today's rate. Energy cost is not a factor worth worrying about when choosing or using a tower fan.
 
 See our [tower fan buying guide](/tower-fan-buying-guide/) for help choosing a model, or [best tower fans](/best-tower-fans/) for specific picks.

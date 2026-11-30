@@ -8,6 +8,12 @@ items:
   - dreo-pilot-max
   - honeywell-hy254e-quietset
   - pifco
+glance:
+  - "No: a standard tower fan should only run upright."
+  - "On its side the impeller rubs its housing, which causes rattling, bearing wear and possible motor overheating."
+  - "Running it on its side can be treated as misuse, so a warranty claim may be refused."
+  - "Only fans sold as multi-orientation, with a manual showing horizontal use, can lie flat."
+  - "For low-level airflow, use a desk, box or pedestal fan instead."
 updatedDate: 2026-06-21
 featured: false
 faqs:

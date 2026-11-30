@@ -10,6 +10,7 @@ import FAQ from '@components/FAQ.astro';
 import AdSlot from '@components/AdSlot.astro';
 import EmailCapture from '@components/EmailCapture.astro';
 import RatingStars from '@components/RatingStars.astro';
+import TopPick from '@components/TopPick.astro';
 import { getProduct, getProducts } from '@data/products';
 import { resolveProductImage } from '@lib/product-image';
 import { SITE, EDITOR, canonical, graph, breadcrumbSchema, faqSchema, reviewSchema, itemListSchema, articleSchema, personSchema } from '@lib/seo';
@@ -76,6 +77,14 @@ const isList = data.kind === 'roundup' || data.kind === 'brand';
 // Guides declare `items` to surface a small pick block; they get no comparison table.
 const guidePicks = data.kind === 'guide' ? items : [];
 const hasAffiliateLinks = Boolean(product) || items.length > 0;
+// First-screen pick: list pages lead with their No. 1, reviews with the product itself.
+const topPick = isList && items.length > 0 ? items[0] : product;
+const topPickLabel = isList ? (items[0]?.award ? `Our top pick: ${items[0].award}` : 'Our top pick') : 'Our verdict';
+const quickAnswer = isList && items[0]
+  ? `Our top pick here is the ${items[0].name}. Best for: ${items[0].bestFor}.`
+  : product
+    ? product.verdict
+    : 'For most UK homes the best all-round choice is a quiet, oscillating tower fan with a timer and remote.';
 ---
 <Base title={data.title} description={data.description} path={path} schema={schema} ogImage={data.ogImage}>
   <!-- Hero -->
@@ -85,6 +94,7 @@ const hasAffiliateLinks = Boolean(product) || items.length > 0;
       <div class="mt-5 max-w-3xl">
         {data.heroEyebrow && <p class="text-sm font-semibold uppercase tracking-wide text-breeze-600">{data.heroEyebrow}</p>}
         <h1 class="mt-2 text-4xl sm:text-5xl leading-[1.05]">{h1}</h1>
+        {topPick && <TopPick product={topPick} label={topPickLabel} linkToReview={isList} />}
         <p class="mt-4 text-lg text-ink-500 leading-relaxed">{data.description}</p>
         <div class="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-ink-400">
           <span class="inline-flex items-center gap-1.5"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#06a4c4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-3.5 3.5-6 8-6s8 2.5 8 6"/></svg>By <a href={EDITOR.url} rel="author" class="font-medium text-ink-700 hover:text-breeze-700">{EDITOR.name}</a></span>
@@ -98,6 +108,19 @@ const hasAffiliateLinks = Boolean(product) || items.length > 0;
 
   <div class="mx-auto max-w-6xl px-4 py-10 grid lg:grid-cols-[1fr_280px] gap-10">
     <article class="min-w-0">
+      <!-- Guide at-a-glance first; its pick card carries its own disclosure line before the button -->
+      {data.kind === 'guide' && data.glance && (
+        <section aria-labelledby="glance-h" class="mb-8 rounded-2xl border border-breeze-100 bg-white shadow-card p-5 sm:p-6">
+          <h2 id="glance-h" class="text-xl mb-3">At a glance</h2>
+          <ol class="space-y-2.5">
+            {data.glance.map((g, i) => (
+              <li class="flex gap-3 text-ink-700 leading-relaxed"><span class="shrink-0 grid place-items-center w-7 h-7 rounded-full bg-breeze-900 text-white text-sm font-display font-semibold">{i + 1}</span><span>{g}</span></li>
+            ))}
+          </ol>
+          {guidePicks[0] && <TopPick product={guidePicks[0]} label="Our pick for most homes" />}
+        </section>
+      )}
+
       {/* ASA/CAP and the Amazon Associates agreement require disclosure before the first
           affiliate link, not only in the footer. Must stay above SpecBox and ComparisonTable. */}
       {hasAffiliateLinks && (
@@ -174,7 +197,7 @@ const hasAffiliateLinks = Boolean(product) || items.length > 0;
         )}
         <div class="rounded-2xl bg-breeze-900 text-white p-5 shadow-lift">
           <p class="font-display font-semibold mb-1">Quick answer</p>
-          <p class="text-sm text-breeze-100/90 leading-relaxed">For most UK homes the best all-round choice is a quiet, oscillating tower fan with a timer and remote. See our <a href="/best-tower-fans/" class="underline hover:text-white">top picks</a>.</p>
+          <p class="text-sm text-breeze-100/90 leading-relaxed">{quickAnswer} See our <a href="/best-tower-fans/" class="underline hover:text-white">top picks</a>.</p>
         </div>
       </div>
     </aside>

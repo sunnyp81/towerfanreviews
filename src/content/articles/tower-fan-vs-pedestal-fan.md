@@ -7,6 +7,11 @@ heroEyebrow: "Tower fan guide"
 items:
   - dreo-pilot-max
   - meacofan-1056
+glance:
+  - "Pick a tower fan for tight floor space, a tidy look, steady low-speed noise, and a remote and timer."
+  - "Pick a pedestal fan for more raw airflow per pound and a head you can raise, lower and tilt."
+  - "Tower fan bases are around 20 to 25cm square; pedestal bases are typically 35 to 50cm across."
+  - "For cooling one person in a typical UK room, both types work about equally well."
 updatedDate: 2026-06-24
 featured: false
 faqs:

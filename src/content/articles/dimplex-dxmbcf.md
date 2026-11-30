@@ -15,7 +15,7 @@ faqs:
   - q: "Is the Dimplex DXMBCF good for a bedroom?"
     a: "It is adequate for a bedroom on the lower speed settings. The lack of a timer or sleep mode is a limitation if you want the fan to switch off automatically overnight. For a dedicated bedroom fan with more control, the Honeywell QuietSet offers a sleep mode and remote for around £20 more."
   - q: "What does DXMBCF stand for in the Dimplex range?"
-    a: "DXMBCF refers to Dimplex's Mont Blanc Cool Fan, the cooling-only variant of the Mont Blanc line. Dimplex also makes a Mont Blanc model with a built-in heater for year-round use, which carries a slightly different model code and a higher price."
+    a: "DXMBCF is the model code for Dimplex's Mont Blanc tower cooling fan. It cools only: it has no heating element. We could find no Mont Blanc model with a heater, so if you want one appliance for summer and winter, look at a dedicated tower fan heater instead."
 relatedSlugs:
   - dimplex-tower-fans
   - best-tower-fans

@@ -162,7 +162,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .prose-tf img { border-radius: var(--radius-xl); box-shadow: var(--shadow-card); }
 
 /* ---- Tables (consistent modern styling) ---- */
-.tf-table-wrap { overflow-x: auto; border-radius: var(--radius-xl); border: 1px solid var(--color-breeze-100); box-shadow: var(--shadow-card); margin: 1.8rem 0; -webkit-overflow-scrolling: touch; }
+.tf-table-wrap { position: relative; overflow-x: auto; border-radius: var(--radius-xl); border: 1px solid var(--color-breeze-100); box-shadow: var(--shadow-card); margin: 1.8rem 0; -webkit-overflow-scrolling: touch; }
 .tf-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; background: #fff; min-width: 560px; }
 .tf-table thead th { background: var(--color-breeze-900); color: #fff; text-align: left; font-family: var(--font-display); font-size: 0.78rem; letter-spacing: 0.04em; text-transform: uppercase; padding: 0.85rem 1rem; }
 .tf-table tbody td { padding: 0.8rem 1rem; border-top: 1px solid var(--color-breeze-50); color: var(--color-ink-700); vertical-align: top; }

@@ -16,7 +16,7 @@ faqs:
   - q: "Are Dimplex tower fans good for bedrooms?"
     a: "Dimplex tower fans are designed as general-purpose cooling appliances rather than specifically quiet bedroom fans. They perform adequately in bedrooms on their lower settings, but buyers with strict noise requirements might prefer a fan from the Honeywell QuietSet range or a Dreo model tuned specifically for quiet operation."
   - q: "Does Dimplex make heater fans?"
-    a: "Yes. Dimplex has a strong heritage in electric heating and several of their tower products combine heating and cooling functions in a single unit. If you want year-round use from a single appliance, the Dimplex range is worth considering alongside the Dyson Hot+Cool."
+    a: "Dimplex is best known for electric heating, but the Mont Blanc tower fans covered here are cooling-only. If you want one tower appliance that heats and cools, see our best tower fan heaters, where the Dyson Hot+Cool is our verified pick."
   - q: "Where can I buy Dimplex fans in the UK?"
     a: "Dimplex fans are available through major UK retailers including Currys, Argos and Amazon, as well as through Dimplex's own website. The brand's retail presence is one of its clear advantages: you can often handle the product in-store before buying, and returns are straightforward."
 relatedSlugs:
@@ -37,7 +37,7 @@ This heritage matters in practical terms. Buying a Dimplex fan means buying from
 
 Dimplex fans are workhorse appliances: practical, unpretentious and built to last through several seasons of regular use. The build quality reflects the brand's heating appliance heritage, with sturdy construction and reliable controls. There is nothing unnecessarily complicated about a Dimplex fan, which suits buyers who want to switch it on, set their preferred speed and get on with their day.
 
-The heater-fan crossover is a genuine distinguishing feature. Given that UK summers are short and winters are long, a fan that also provides useful heating during the colder months offers better year-round value than a cooling-only model. Dimplex brings real expertise to the heating side of this, which is more than can be said for some brands that add heating as an afterthought.
+Dimplex's background is electric heating, and that heritage shows in sturdy, no-nonsense controls. Its Mont Blanc tower fans, though, are cooling-only: if you want one appliance that also heats, look at our [best tower fan heaters](/best-tower-fan-heaters/) instead.
 
 Retail availability is another practical strength. Dimplex fans appear in Currys, Argos and similar stores, which means you can physically compare them before buying and handle returns in person if needed. This is genuinely useful for buyers who are less comfortable with online-only purchasing.
 
@@ -51,9 +51,9 @@ The noise profile at higher settings is unremarkable by mid-range standards. Dim
 
 ## Choosing within the Dimplex range
 
-The two models in our comparison above represent the main options currently available. The DXMBCF is the more compact and straightforward cooling fan, suited to standard room cooling use. The Mont Blanc model offers a step up in finish and, depending on the specific variant, may include additional features or a wider oscillation arc.
+The two models in our comparison above represent the main options currently available. The DXMBCF is the more compact and straightforward cooling fan, suited to standard room cooling use. Our second Dimplex entry was previously described on this site as a Mont Blanc fan and heater, but we could find no heating Mont Blanc model, so treat it as a cooling fan.
 
-If year-round use matters, lean toward whichever Dimplex model includes heating functionality. If you want a simple, reliable summer fan and nothing more, either model does the job dependably.
+Neither model heats, so if year-round use matters, a dedicated tower fan heater is the better buy. If you want a simple, reliable summer fan and nothing more, the Dimplex range does the job dependably.
 
 ## Value verdict
 

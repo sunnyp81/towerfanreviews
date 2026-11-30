@@ -84,4 +84,13 @@ export function affiliateUrl(p: Product): string {
   return `https://www.amazon.co.uk/s?k=${q}&tag=${AFFILIATE_TAG}`;
 }
 
+/** Price band for display. Exact prices are not shown: Amazon prices change and the
+ *  Associates agreement does not allow static Amazon price display. */
+export function priceBand(p: Product): string | undefined {
+  if (!p.priceGBP) return undefined;
+  if (p.priceGBP < 60) return 'Under £60';
+  if (p.priceGBP <= 150) return '£60 to £150';
+  return 'Over £150';
+}
+
 export { AFFILIATE_TAG };

@@ -26,6 +26,8 @@ const articles = defineCollection({
     publishDate: z.coerce.date().default(new Date('2026-06-21')),
     updatedDate: z.coerce.date().optional(),
     featured: z.boolean().default(false),
+    /** guide only: 3 to 5 numbered answer points shown in an At a glance card under the disclosure */
+    glance: z.array(z.string()).min(3).max(5).optional(),
     faqs: z.array(faq).default([]),
     relatedSlugs: z.array(z.string()).default([]),
     /** override default OG/social image */

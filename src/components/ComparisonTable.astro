@@ -1,5 +1,5 @@
 ---
-import { type Product, affiliateUrl } from '@data/products';
+import { type Product, affiliateUrl, priceBand } from '@data/products';
 import RatingStars from './RatingStars.astro';
 interface Props { products: Product[]; specLabels?: string[]; caption?: string; }
 const { products, caption } = Astro.props;
@@ -19,7 +19,7 @@ const valueOf = (p: Product, label: string) => p.specs.find((s) => s.label === l
         <th scope="col">Tower fan</th>
         <th scope="col">Rating</th>
         {specLabels.map((l) => <th scope="col">{l}</th>)}
-        <th scope="col">Price</th>
+        <th scope="col">Price band</th>
         <th scope="col"><span class="sr-only">Buy</span></th>
       </tr>
     </thead>
@@ -32,7 +32,7 @@ const valueOf = (p: Product, label: string) => p.specs.find((s) => s.label === l
           </th>
           <td><RatingStars rating={p.rating} size="sm" /></td>
           {specLabels.map((l) => <td>{valueOf(p, l)}</td>)}
-          <td class="whitespace-nowrap font-semibold text-ink-900">{p.priceGBP ? `~£${p.priceGBP}` : '-'}</td>
+          <td class="whitespace-nowrap font-semibold text-ink-900">{priceBand(p) ?? '-'}</td>
           <td>
             <a href={affiliateUrl(p)} target="_blank" rel="nofollow sponsored noopener noreferrer" class="btn btn-cta !px-4 !py-3 text-sm whitespace-nowrap">Check price<span class="sr-only"> for {p.name} on Amazon (opens in a new tab)</span></a>
           </td>

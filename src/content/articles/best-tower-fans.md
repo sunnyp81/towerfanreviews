@@ -14,7 +14,7 @@ items:
   - honeywell-hy254e-quietset
   - dyson-hot-cool
   - vonhaus
-updatedDate: 2026-06-21
+updatedDate: 2026-11-30
 featured: true
 faqs:
   - q: "What is the best tower fan in the UK right now?"
@@ -29,9 +29,20 @@ relatedSlugs:
   - best-quiet-tower-fans
 ---
 
-The best tower fan for most UK homes in 2026 is the [Dyson Cool AM07](/dyson-cool-am07/): owners rate it among the quietest fans at low speed, it oscillates through 70 degrees and it is safe around children. If you want similar performance at a lower price, the Dreo Pilot Max is the standout mid-range choice at around £90, with 9 speeds, a solid remote and low settings owners rate as quiet.
+The best tower fan for most UK homes in 2026 is the [Dyson Cool AM07](/dyson-cool-am07/): owners rate it among the quietest fans at low speed, it oscillates through 70 degrees and it is safe around children. If you want similar performance at a lower price, the Dreo Pilot Max is the standout mid-range choice at around £90, with a solid remote and low settings owners rate as quiet.
 
 A good tower fan is one of the cheapest ways to make a British heatwave bearable, but the market is flooded with near-identical models making near-identical claims. We have compared every price point using published specs and verified owner reviews to find the ones genuinely worth buying, and ranked them above.
+
+## The best tower fan for each need
+
+Each pick below answers a different need, ranked on published specs, owner reviews and running cost.
+
+- **Best overall:** the Dyson Cool AM07, for quiet running, a bladeless design and a 70 degree sweep.
+- **Best value:** the Dreo Pilot Max, with a remote and low settings owners rate as quiet.
+- **Quietest for bedrooms:** the MeacoFan 1056, which owners rate among the quietest fans at low speed.
+- **For winter as well as summer:** the Dyson Hot+Cool AM09, the one fan here that also heats.
+- **On a tight budget:** our [best cheap tower fans](/best-cheap-tower-fans/) under £60.
+- **Bladeless only:** the Dyson Cool AM07 again, or a lower-priced bladeless lookalike.
 
 ## How we chose our top picks
 
@@ -56,6 +67,6 @@ Higher wattage does not always mean more airflow: a well-designed 45W motor can 
 
 The gap between a £50 fan and a £330 one is not usually airflow: it is refinement. Premium fans are quieter, better built, safer (bladeless) and nicer to look at. Owners report that budget fans from brands like Dreo, Levoit and Vonhaus now cool just as effectively; you simply accept a little more noise and plainer styling. Decide which of those you care about before you spend.
 
-The Levoit tower fan is worth a look in the mid-range: owners rate it well for covering larger rooms, and it has a tidy remote. For bedroom use on a budget, the Russell Hobbs tower fan includes a timer and remote without costing much. If you want year-round utility, the Dyson Hot + Cool handles both heating and cooling from one appliance, and the cordless Shark FlexBreeze is the one genuinely portable option here, running off a battery on the patio as happily as indoors.
+The Levoit tower fan is worth a look in the mid-range: owners rate it well for covering larger rooms, and it has a tidy remote. For bedroom use on a budget, the Russell Hobbs tower fan includes a timer and remote without costing much. If you want year-round utility, the Dyson Hot + Cool handles both heating and cooling from one appliance. If you want a fan you can carry between rooms and out to the garden without a cable, look at the cordless [Shark FlexBreeze](/shark-flexbreeze-tower/).
 
 For a full walk-through of features, sizes and brands, read our [tower fan buying guide](/tower-fan-buying-guide/).
