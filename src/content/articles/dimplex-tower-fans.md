@@ -7,7 +7,6 @@ heroEyebrow: "Brand guide"
 brand: Dimplex
 items:
   - dimplex-dxmbcf
-  - dimplex-mont-blanc
 updatedDate: 2026-11-30
 featured: false
 faqs:
@@ -51,9 +50,9 @@ The noise profile at higher settings is unremarkable by mid-range standards. Dim
 
 ## Choosing within the Dimplex range
 
-The two models in our comparison above represent the main options currently available. The DXMBCF is the more compact and straightforward cooling fan, suited to standard room cooling use. Our second Dimplex entry was previously described on this site as a Mont Blanc fan and heater, but we could find no heating Mont Blanc model, so treat it as a cooling fan.
+The Dimplex tower fan we cover is the Mont Blanc, model DXMBCF: a straightforward cooling fan for standard room use. An earlier version of this site also reviewed a "Mont Blanc fan and heater", but we could find no heating Mont Blanc model, so that review now points to the DXMBCF review.
 
-Neither model heats, so if year-round use matters, a dedicated tower fan heater is the better buy. If you want a simple, reliable summer fan and nothing more, the Dimplex range does the job dependably.
+The Mont Blanc does not heat, so if year-round use matters, a dedicated tower fan heater is the better buy. If you want a simple, reliable summer fan and nothing more, our [Dimplex DXMBCF review](/dimplex-dxmbcf/) covers it in full.
 
 ## Value verdict
 

@@ -77,7 +77,7 @@ export const products: Product[] = [
       { label: 'Power', value: '~45W' },
       { label: 'Height', value: '85 cm' },
     ],
-    hasReview: true,
+    hasReview: false,
   },
   {
     slug: 'honeywell-hy254e-quietset',

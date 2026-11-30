@@ -1,5 +1,6 @@
 ---
 kind: review
+draft: true
 title: "Dimplex Mont Blanc Review: Does It Heat? (2026)"
 description: "The Dimplex Mont Blanc is sold as a cooling tower fan, not a heater. Our correction on its heating claims, plus its fan performance and value."
 h1: "Dimplex Mont Blanc Tower Fan Review"

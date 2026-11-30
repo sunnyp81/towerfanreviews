@@ -7,10 +7,13 @@
 # Google already prefers. Methodology page renamed: we do not run a test lab.
 /dyson-am07/                               /dyson-cool-am07/               301
 /how-we-test/                              /how-we-rate/                   301
+# Dimplex Mont Blanc review described a heater model that does not exist; same fan as the DXMBCF
+# (Sunny approved 30 Nov 2026). Source kept as draft in src/content/articles/dimplex-mont-blanc.md.
+/dimplex-mont-blanc/                       /dimplex-dxmbcf/                301
 
 # --- High-impression brand/model pages ---
 /dyson-pure-cool/                          /dyson-tower-fans/               301
-/dimplex-mont-blanc-cooling-fan-review/    /dimplex-mont-blanc/            301
+/dimplex-mont-blanc-cooling-fan-review/    /dimplex-dxmbcf/                301
 /bionaire-bt19-iuk/                        /best-tower-fans/               301
 /honeywell-quietset/                       /honeywell-hy254e-quietset/    301
 /electriq-bladeless/                       /best-bladeless-tower-fans/    301
